@@ -12,16 +12,19 @@ body > main ul {margin: 0% 0% 0% 3%; padding: 0% 0% 0.5% 0%;  list-style-type: n
 body > main ul li {margin: 0% 0% 0% 1%; padding: 0% 0% 0.5% 0%; line-height: 1.2em;}
 
 body > main p { margin: 0% 0% 0% 3% ;  padding: 0% 0% 0.5% 1%; line-height: 1.4em; overflow-wrap: break-word; }
-body > main > h1 + p { margin: 0% 0% 0% 2% ;  padding: 0% 0% 0.5% 1%; }
-body > main > h2 + p { margin: 0% 0% 0% 3% ;  padding: 0% 0% 0.5% 1%; }
+/* Paragraphs directly in main (Definition, Scope Note, the index introduction):
+   one left edge for the first and later paragraphs, and a gap in em, not in % of the page width
+   (2026-12-15, 95.01.01 S-008). The h1 + p and h2 + p rules that set the first paragraph apart are gone. */
+body > main > p { margin: 0 0 0.6em 3%; padding: 0 0 0 1%; line-height: 1.45em; }
 
 body > aside header nav {margin: 0 0 0 0; padding: 0 0 0 0; }
 body > aside header nav ul {margin: 0 0 0 0; padding: 0 0 0 0; }
 
 body > aside ul {margin: 0% 1% 0% 0%; padding: 0% 0% 0.5% 0%; list-style-type: none;}
-body > aside ul li {margin: 0% 4% 0% 2%; padding: 0% 0% 0.5% 0%; line-height: 1.2em;}
+body > aside ul li {margin: 0 4% 0.45em 2%; padding: 0; line-height: 1.35em;}
 
-body > aside p { margin: 0% 4% 0% 2% ;  padding: 0% 0% 0.5% 0%; line-height: 1.2em;  overflow-wrap: break-word; }
+/* aside: more space between paragraphs and list items, and a looser line (2026-12-15, 95.01.01 S-008) */
+body > aside p { margin: 0 4% 0.6em 2%; padding: 0; line-height: 1.35em;  overflow-wrap: break-word; }
 
 aside > header > nav > ul.navlist li {display: inline; margin-right: 1em; font-size: 90%; }
 
